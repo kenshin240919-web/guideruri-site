@@ -39,7 +39,7 @@ export const startGuides = [
     intro: '관공서나 회사에 서류를 내라고 할 때 스캐너가 없어도 휴대폰으로 충분합니다. 종이를 파일로 만들고, 필요하면 서명하고, 제출처가 요구하는 형식과 용량에 맞추는 순서로 보세요. 인쇄가 막힐 때 볼 글도 함께 두었습니다.',
     steps: [
       ['종이를 파일로 만들기', '휴대폰 종류에 맞는 스캔 방법을 고르세요.', ['iphone-scan', 'android-drive-scan-pdf']],
-      ['서명하고 PDF로 저장하기', '받은 서류에 서명하거나, 웹페이지 내용을 PDF로 남길 때입니다.', ['iphone-sign-pdf', 'webpage-to-pdf']],
+      ['서명하고 PDF로 저장하기', '내려받은 서류가 어디 있는지 찾고, 서명하거나, 웹페이지 내용을 PDF로 남길 때입니다.', ['iphone-find-downloaded-files', 'iphone-sign-pdf', 'webpage-to-pdf']],
       ['형식과 용량 맞추기', '제출처가 PDF나 JPG만 받거나 용량을 제한할 때 확인합니다.', ['file-formats', 'photo-size', 'zip-unzip']],
       ['종이로 뽑아야 할 때', '프린터가 오프라인이거나 인쇄가 멈췄을 때 볼 글입니다.', ['printer-offline', 'windows-printer-stuck-queue']]
     ]
