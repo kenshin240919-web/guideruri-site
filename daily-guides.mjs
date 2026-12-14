@@ -1,5 +1,48 @@
 export const dailyGuides = [
   {
+    slug: 'windows-forgot-pin-or-password', cat: 'PC·프린터', icon: 'pc',
+    title: '컴퓨터 로그인이 막혔어요, PIN과 암호 중 무엇을 잊었는지부터 가려 보세요',
+    desc: '윈도우 로그인 화면에서 번호가 틀렸다고 나오나요? 컴퓨터 전용 번호인 PIN과 Microsoft 계정 암호는 서로 다르고, 다시 만드는 길도 달라요. 파일이 지워질 수 있는 초기화를 누르기 전에 확인할 것을 적었어요.',
+    time: '6분',
+    published: '2026-12-14', modified: '2026-12-14', reviewed: '2026-12-14',
+    checked: 'Microsoft 지원의 Windows 로그인·계정 도움말을 2026년 12월 14일에 읽고 정리했어요.',
+    lead: '어제까지 잘 쓰던 컴퓨터가 오늘은 번호가 틀렸다고 해요. 몇 번 더 넣어 봐도 같으면 아는 비밀번호를 닥치는 대로 치게 되는데, 그러면 더 헷갈려요.\n\n<b>윈도우가 묻는 것은 셋 중 하나예요.</b> 이 컴퓨터에서만 쓰는 PIN, 이메일 주소와 짝인 Microsoft 계정 암호, 이 컴퓨터 안에만 있는 로컬 계정 암호예요. Microsoft 계정을 쓰는 컴퓨터라면 PIN과 암호를 둘 다 잊어도 본인 확인을 거쳐 새로 만들 수 있어요. 로컬 계정은 보안 질문의 답처럼 미리 정해 둔 것이 있어야 풀려요.',
+    note: '집에서 쓰는 Windows 11 컴퓨터 기준이에요. 버전에 따라 버튼 글자가 조금 달라요. 회사나 학교에서 받은 컴퓨터는 담당자가 계정을 관리하니, 직접 바꾸지 말고 담당자에게 물어보세요.',
+    sections: [
+      ['지금 묻는 게 PIN인가요, 암호인가요?', '입력 칸에 흐리게 적힌 글자부터 읽으세요. ‘PIN’이라고 쓰여 있으면 이메일 비밀번호를 아무리 정확히 넣어도 안 열려요.\n\n<b>PIN</b>은 컴퓨터 한 대에서만 쓰는 번호예요. 노트북과 거실 컴퓨터의 PIN이 서로 다를 수 있어요. 보통 숫자지만, 만들 때 문자와 기호를 쓰도록 골랐다면 글자가 섞여 있어요.\n\n<b>Microsoft 계정 암호</b>는 Outlook 메일이나 OneDrive에 들어갈 때 쓰는 암호와 같아요. 휴대폰에서 이 암호를 바꾸면 컴퓨터에서 쓰는 암호도 바뀌어요. PIN은 그대로예요.\n\n<b>로컬 계정 암호</b>는 이메일 없이 만든 계정의 암호예요. 인터넷 어디에도 연결돼 있지 않아서 휴대폰으로는 바꿀 수 없어요.\n\n칸 아래에 ‘로그인 옵션’이 보이면 눌러 보세요. PIN이 생각 안 나도 암호를 기억한다면 여기서 암호 입력으로 바꿔 바로 들어갈 수 있어요. 반대도 돼요.'],
+      ['번호는 분명히 맞는데 틀렸다고 하나요?', '새로 만들기 전에 세 가지만 보세요.\n\n① <b>계정 이름이 내 것인가요?</b> 가족과 같이 쓰는 컴퓨터는 마지막에 쓴 사람의 이름이 화면에 떠 있을 때가 있어요. 화면에서 내 이름을 고른 다음 넣으세요.\n\n② <b>다른 기기의 번호를 넣고 있지 않나요?</b> 휴대폰 잠금 번호나 다른 컴퓨터의 PIN과 헷갈리기 쉬워요.\n\n③ <b>키보드가 제대로 눌리나요?</b> 로그인 화면 오른쪽 아래 접근성 단추를 누르고 <b>화상 키보드</b>를 고르면 화면에 자판이 나와요. 마우스로 숫자를 눌러 보세요. 이걸로 들어가지면 번호는 맞았고 키보드 쪽에 문제가 있는 거예요. 노트북이라면 숫자 자판을 켜고 끄는 Num Lock 키부터 확인하세요.\n\n지문이나 얼굴로 로그인하던 분은 그 기능이 안 될 때 갑자기 PIN을 쓰게 돼요. 만들어 두고 몇 달 동안 안 쓴 번호라 기억이 안 나는 게 당연해요. 아래에서 새로 만들면 돼요.'],
+      ['PIN을 잊었고, 이메일 주소로 쓰는 계정인가요?', 'PIN 칸 아래에서 <b>PIN을 잊어버렸다는 글자</b>를 찾아 누르세요. 안내에 따라 본인 확인을 마치면 새 PIN을 만드는 화면이 나와요. 계정이 여러 개인 컴퓨터라면 다시 만들 계정을 먼저 고르세요.\n\n이 글자가 안 보이면 로컬 계정일 수 있어요. 로컬 계정은 로그인 화면에서 PIN만 따로 다시 만들 수 없어요. <b>로그인 옵션 → 암호 입력</b>으로 들어간 뒤, <b>설정 → 계정 → 로그인 옵션 → PIN(Windows Hello)</b>에서 바꾸세요.\n\n<b>잊지도 않았는데 PIN을 새로 만들라고 하나요?</b> 보안 업데이트나 시스템 변경 뒤에 그럴 수 있어요. 안내대로 다시 만들면 돼요. 밤사이 컴퓨터가 혼자 다시 시작돼서 이 화면을 만났다면 <a href="/guides/windows-update-restart-active-hours/">윈도우 재시작 시간 정하기</a>도 해 두세요.'],
+      ['Microsoft 계정 암호까지 잊었나요?', '휴대폰으로 바꾸는 쪽이 쉬워요. 로그인 화면에 있는 ‘암호를 잊어버렸음’을 눌러도 같은 일을 해요.\n\n① 휴대폰 인터넷 창의 주소 칸에 <b>account.live.com/ResetPassword.aspx</b>를 직접 쳐서 들어가세요.\n\n② 컴퓨터에서 쓰던 계정의 이메일 주소를 넣고 <b>다음</b>을 누르세요.\n\n③ 확인 코드를 받을 곳을 고르세요. 화면에는 이메일이나 전화번호 일부만 보여요. 가려진 부분을 직접 쳐 넣어야 코드를 보내 줘요. 이메일은 앞부분, 전화번호는 끝 네 자리예요.\n\n④ 받은 코드를 넣고 새 암호를 만드세요.\n\n⑤ 컴퓨터로 돌아와 <b>새 암호</b>로 로그인하세요. PIN도 잊었다면 들어간 뒤 설정에서 다시 만들면 돼요.\n\n이메일 주소가 생각 안 나면 Microsoft의 <a href="https://support.microsoft.com/ko-kr/accounts-billing/manage/forgotten-your-microsoft-account-username">사용자 이름 찾기 페이지</a>에서 등록해 둔 전화번호나 다른 이메일로 찾으세요. <b>j********@outlook.com</b>처럼 일부만 보여 주니, 이걸 보고 전체 주소를 떠올려야 해요.'],
+      ['확인 코드가 안 오거나, 코드를 받던 번호가 바뀌었나요?', '코드가 늦는다고 ‘코드 받기’를 계속 누르지 마세요. 짧은 시간에 여러 번 요청하면 Microsoft가 수상한 행동으로 보고 코드를 한동안 안 보낼 수 있어요.\n\n먼저 스팸 메일함을 보세요. 진짜 확인 메일은 주소가 <b>@accountprotection.microsoft.com</b>으로 끝나요. 문자로 받기로 했다면 모르는 번호를 차단해 두지 않았는지도 확인하세요. 그래도 없으면 다른 확인 방법을 고르거나, 하루 쉬었다가 다시 하세요.\n\n<b>예전 번호라 코드를 받을 수 없나요?</b> 로그인 도우미를 먼저 해 보고, 안 되면 계정 복구 양식을 쓰세요. 예전에 쓴 암호나 이용한 서비스를 적어 내 계정임을 설명하는 양식이에요. 결과는 24시간 안에 내가 적은 다른 이메일로 오고, 하루에 두 번까지 낼 수 있어요. 확실하지 않은 칸은 짐작해서 적어도 불리하지 않아요. 평소 그 계정을 쓰던 기기로 집에서 작성하세요.\n\n다만 2단계 인증을 켜 뒀는데 확인받을 방법이 하나도 안 남았다면 이 양식으로도 못 풀어요. 상담원도 암호를 대신 바꿔 주지 못해요.'],
+      ['이메일 없이 만든 로컬 계정인가요?', '암호 칸 옆의 화살표를 누르고, 틀렸다는 안내가 나오면 <b>확인</b>을 누르세요. 이어서 <b>암호 재설정</b>을 고르세요. 계정을 만들 때 정한 보안 질문에 답하면 새 암호를 만들 수 있어요.\n\n보안 질문의 답도 모르겠다면 남은 길은 둘이에요.\n\n· <b>암호 재설정 디스크</b>: 예전에 USB로 만들어 뒀다면 꽂고 ‘암호 재설정 디스크 사용’을 누르세요. 잊은 뒤에는 새로 만들 수 없어요.\n\n· <b>같은 컴퓨터의 다른 관리자 계정</b>: 가족이 관리자 계정으로 로그인할 수 있으면 ‘컴퓨터 관리’를 열고 <b>로컬 사용자 및 그룹 → 사용자</b>에서 내 이름을 마우스 오른쪽 버튼으로 눌러 ‘암호 설정’을 고르세요. 윈도우 종류에 따라 이 메뉴가 없을 수 있어요.\n\n셋 다 안 되면 컴퓨터를 초기화해야 해요. 그 전에 바로 아래 내용을 꼭 읽으세요.'],
+      ['‘PC 초기화’를 눌러도 되나요?', '아직 누르지 마세요. <b>암호 재설정</b>은 열쇠를 새로 만드는 일이고, <b>PC 초기화</b>는 윈도우를 다시 설치하는 일이에요. 이름이 비슷해서 같은 버튼으로 알기 쉬워요.\n\n초기화에는 두 가지가 있어요. ‘내 파일 유지’는 문서와 사진을 남기지만 설치한 프로그램과 설정이 지워져요. ‘모든 항목 제거’는 사진과 문서까지 전부 지워요. 실수로 뒤쪽을 고르면 돌이키기 어려워요.\n\n컴퓨터가 켜지다 말고 <b>BitLocker 복구 키</b>라는 48자리 숫자를 묻는다면 PIN이나 암호와는 다른 번호예요. 컴퓨터 저장 장치를 잠가 둔 열쇠라서 로그인 암호를 넣어도 안 열려요. 화면에 나온 복구 키 ID 앞 8자리를 적고, 휴대폰에서 <b>aka.ms/myrecoverykey</b>로 들어가 Microsoft 계정으로 로그인한 뒤 ID가 같은 키를 찾으세요. 다른 사람이 컴퓨터를 처음 설정해 줬다면 그 사람 계정에 들어 있을 수 있어요. 키를 못 찾아 초기화하면 파일이 모두 지워져요.\n\n중요한 사진이 들어 있고 백업이 없다면 초기화는 미루고, 컴퓨터를 산 곳이나 제조사 서비스 센터에 먼저 상담하세요.'],
+      ['다시 들어갔다면, 오늘 무엇을 해 둘까요?', '<b>내 계정이 어느 쪽인지 확인하세요.</b> <b>설정 → 계정 → 사용자 정보</b>로 가 보세요. ‘대신 Microsoft 계정으로 로그인’이 보이면 지금은 로컬 계정이에요. ‘대신 로컬 계정으로 로그인’이 보이면 지금은 Microsoft 계정이고요. 누르면 바뀔 쪽이 적혀 있어서 반대로 읽기 쉬워요. 확인만 하고 누르지는 마세요.\n\n<b>Microsoft 계정이라면</b> 확인 코드를 받을 이메일과 전화번호가 지금 쓰는 것인지 보세요. Microsoft는 개인 계정의 문자 확인을 차츰 없애겠다고 했어요. 전화번호 하나만 믿지 말고 자주 여는 이메일도 넣어 두세요.\n\n<b>로컬 계정이라면</b> USB를 꽂고 제어판 검색 칸에 ‘암호 재설정’을 쳐서 <b>암호 재설정 디스크 만들기</b>를 해 두세요. 나중에 암호를 바꿔도 이 USB를 그대로 쓸 수 있어요. 암호를 바꿀 수 있는 열쇠인 셈이니 컴퓨터 옆에 꽂아 두지 말고 따로 보관하세요.\n\n사진과 문서는 다른 곳에도 한 벌 남겨 두세요. 외장 드라이브에 자동으로 남기는 파일 히스토리는 <a href="/guides/windows-recover-deleted-files/">지운 파일 되돌리기 글</a>에 나와 있어요.']
+    ],
+    extra: '<section><h2>화면에 나온 말로 찾는 확인표</h2><div class="table-scroll"><table><caption>로그인이 막힌 모습별 원인과 할 일</caption><thead><tr><th scope="col">화면에 나온 것</th><th scope="col">원인</th><th scope="col">할 일</th></tr></thead><tbody><tr><td>PIN이 틀렸다고 함</td><td>다른 기기의 번호이거나 잊어버림</td><td>로그인 옵션에서 암호로 들어가기, 또는 PIN 다시 만들기</td></tr><tr><td>PIN을 잊었다는 글자가 없음</td><td>로컬 계정일 수 있음</td><td>암호로 들어간 뒤 설정에서 PIN 바꾸기</td></tr><tr><td>PIN을 새로 만들라고 함</td><td>보안 업데이트나 시스템 변경</td><td>안내대로 다시 만들기</td></tr><tr><td>휴대폰으로 바꾼 암호가 안 먹힘</td><td>PIN 칸에 넣고 있거나 다른 계정의 암호를 바꿈</td><td>입력 칸 글자와 계정 이름 확인하기</td></tr><tr><td>48자리 복구 키를 물음</td><td>BitLocker로 저장 장치가 잠김</td><td>aka.ms/myrecoverykey에서 키 찾기</td></tr><tr><td>전화하라는 번호가 떠 있음</td><td>가짜 경고</td><td><b>전화하지 말고</b> 창 닫기</td></tr></tbody></table></div></section>',
+    faq: [
+      ['휴대폰에서 암호를 바꿨는데 컴퓨터 PIN도 바뀌나요?', '아니요. Microsoft 계정 암호와 PIN은 따로예요. 예전 PIN이 생각나면 그 번호를 그대로 쓰면 돼요. PIN까지 바꾸고 싶다면 로그인한 뒤 설정 → 계정 → 로그인 옵션에서 바꾸세요.'],
+      ['Microsoft에 전화하면 풀어 주나요?', '상담원은 암호 재설정 링크를 보내거나 계정 정보를 대신 바꿀 수 없어요. 그래서 “암호를 풀어 주겠다”며 먼저 걸려 온 전화는 사기로 보고 끊으세요. Microsoft의 경고 화면에는 전화번호가 나오지 않아요. 원격으로 컴퓨터에 들어오게 해 달라는 말도 들어주지 마세요. 휴대폰에 뜨는 가짜 경고는 <a href="/guides/android-chrome-site-alerts/">크롬 사이트 알림 끄는 글</a>에서 다뤘어요.'],
+      ['신청하지도 않은 확인 코드가 왔어요.', '누가 내 계정에 들어오려 했거나, 남이 자기 번호를 잘못 적었을 수 있어요. 코드를 누구에게도 알려 주지 말고 그냥 두세요. 코드가 없으면 그 사람은 들어오지 못해요.'],
+      ['암호 푸는 프로그램을 받아서 써도 될까요?', '권하지 않아요. 로그인을 뚫어 준다는 프로그램은 누가 만들었는지 알기 어렵고, 나쁜 프로그램이 섞여 있을 수 있어요. 내 계정이 맞다면 위의 공식 방법으로 푸세요.']
+    ],
+    sources: [
+      ['Microsoft 지원 · Windows Hello PIN 변경 또는 다시 설정', 'https://support.microsoft.com/ko-kr/windows/security/change-or-reset-your-pin-in-windows'],
+      ['Microsoft 지원 · Windows에서 Microsoft 계정 암호 변경 또는 재설정', 'https://support.microsoft.com/ko-kr/accounts-billing/security/change-or-reset-your-microsoft-account-password-in-windows'],
+      ['Microsoft 지원 · 잊어버린 Microsoft 계정 암호 다시 설정', 'https://support.microsoft.com/ko-kr/accounts-billing/manage/reset-a-forgotten-microsoft-account-password'],
+      ['Microsoft 지원 · Windows에서 로컬 계정 암호 변경 또는 재설정', 'https://support.microsoft.com/ko-kr/windows/security/change-or-reset-your-local-account-password-in-windows'],
+      ['Microsoft 지원 · 로컬 계정에 대한 암호 초기화 디스크 만들기', 'https://support.microsoft.com/ko-kr/windows/security/identity-signin/create-a-password-reset-disk-for-a-local-account-in-windows'],
+      ['Microsoft 지원 · 로컬 계정에서 Microsoft 계정으로 변경', 'https://support.microsoft.com/ko-kr/accounts-billing/manage/change-from-a-local-account-to-a-microsoft-account-in-windows'],
+      ['Microsoft 지원 · Microsoft 계정 사용자 이름을 잊음', 'https://support.microsoft.com/ko-kr/accounts-billing/manage/forgotten-your-microsoft-account-username'],
+      ['Microsoft 지원 · Microsoft 확인 코드 문제 해결', 'https://support.microsoft.com/ko-kr/accounts-billing/manage/troubleshoot-microsoft-verification-code-issues'],
+      ['Microsoft 지원 · Microsoft 계정 복구 양식 도움말', 'https://support.microsoft.com/ko-kr/accounts-billing/manage/help-with-the-microsoft-account-recovery-form'],
+      ['Microsoft 지원 · Windows Hello의 일반적인 문제 및 문제 해결 팁', 'https://support.microsoft.com/ko-kr/windows/security/windows-hello-common-issues-and-troubleshooting-tips'],
+      ['Microsoft 지원 · 화상 키보드를 사용하여 입력하기', 'https://support.microsoft.com/ko-kr/accessibility/windows/use-the-on-screen-keyboard-osk-to-type'],
+      ['Microsoft 지원 · PC 초기화', 'https://support.microsoft.com/ko-kr/windows/experience/backup-recovery/reset-your-pc'],
+      ['Microsoft 지원 · BitLocker 복구 키 찾기', 'https://support.microsoft.com/ko-kr/windows/security/encryption/find-your-bitlocker-recovery-key'],
+      ['Microsoft 지원 · 온라인 사기와 공격으로부터 보호하기(영문)', 'https://support.microsoft.com/en-us/support/protect-yourself-from-online-scams-and-attacks']
+    ]
+  },
+  {
     slug: 'word-excel-read-only-protected-view', cat: '사진·문서', icon: 'file',
     title: '받은 워드·엑셀 파일에 글자가 안 써져요, 화면 위쪽 문구부터 읽어 보세요',
     desc: '메일로 받은 신청서를 열었는데 글자가 안 써진다면 화면 위쪽 막대를 보세요. 노란 막대, 빨간 막대, ‘읽기 전용’, ‘잠겨 있음’은 원인도 푸는 법도 달라요. 누르면 안 되는 버튼도 따로 적었어요.',
