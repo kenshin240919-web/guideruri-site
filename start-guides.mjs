@@ -31,7 +31,7 @@ export const startGuides = [
       ['자주 쓰는 기능 익히기', '화면 캡처, 복사 기록, 내려받은 파일 찾기, 파일 이름 끝(확장자) 보기, 압축 풀기입니다.', ['windows-screenshot', 'windows-clipboard-history', 'find-downloads', 'show-file-extensions', 'zip-unzip']],
       ['인터넷 창(크롬) 다루기', '화면이 갑자기 커졌거나, 탭을 실수로 닫았거나, 페이지가 이상하게 보이거나, 파일·주소가 엉뚱한 프로그램으로 열릴 때입니다.', ['chrome-zoom', 'chrome-reopen-closed-tab', 'chrome-cache', 'chrome-search-engine-changed', 'windows-default-apps-pdf-browser']],
       ['컴퓨터가 이상할 때', '켤 때 느리거나, 저장 공간이 부족하거나, 소리·와이파이가 안 될 때 차례로 확인합니다.', ['windows-startup-apps', 'windows-free-up-drive-space', 'windows-no-sound-fix', 'windows-wifi-not-connecting', 'windows-screen-rotated-sideways']],
-      ['켜고 로그인할 때', 'PIN이나 암호가 생각나지 않거나, 업데이트 때문에 컴퓨터가 혼자 다시 시작될 때입니다.', ['windows-forgot-pin-or-password', 'windows-update-restart-active-hours']]
+      ['켜고 로그인할 때', 'PIN이나 암호가 생각나지 않거나, 업데이트 때문에 컴퓨터가 혼자 다시 시작되거나, 한글이 안 쳐질 때입니다.', ['windows-forgot-pin-or-password', 'windows-update-restart-active-hours', 'windows-korean-english-input-switch']]
     ]
   },
   {
