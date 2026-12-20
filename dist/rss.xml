@@ -7,6 +7,13 @@
 <language>ko</language>
 <atom:link href="https://guideruri.com/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>엑셀 인쇄에서 마지막 한 칸만 다음 장으로 넘어갈 때, 종이에 맞추는 설정 네 가지</title>
+<link>https://guideruri.com/guides/excel-print-fit-one-page/</link>
+<guid isPermaLink="true">https://guideruri.com/guides/excel-print-fit-one-page/</guid>
+<description>회비 장부를 뽑았는데 ‘비고’ 칸만 둘째 장에 따로 나왔나요? 엑셀은 화면에서 종이 경계가 잘 안 보여요. 글씨를 덜 줄이면서 표를 종이 너비에 맞추는 순서와, 일부만 인쇄될 때 풀어야 할 설정을 적었어요.</description>
+<pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
 <title>갤럭시에서 스팸 번호를 막았더니 인증 문자까지 안 와요, 차단 목록은 세 군데에 있어요</title>
 <link>https://guideruri.com/guides/galaxy-block-spam-calls-texts/</link>
 <guid isPermaLink="true">https://guideruri.com/guides/galaxy-block-spam-calls-texts/</guid>
