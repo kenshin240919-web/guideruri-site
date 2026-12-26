@@ -42,6 +42,7 @@ export const startGuides = [
       ['종이를 파일로 만들기', '휴대폰 종류에 맞는 스캔 방법을 고르세요.', ['iphone-scan', 'android-drive-scan-pdf']],
       ['서명하고 PDF로 저장하기', '내려받은 서류가 어디 있는지 찾고, 글자가 안 써지는 워드·엑셀 양식을 풀고, 저장하지 않고 닫은 문서를 되살리고, 서명하거나, 웹페이지 내용을 PDF로 남길 때입니다.', ['iphone-find-downloaded-files', 'word-excel-read-only-protected-view', 'word-recover-unsaved-document', 'iphone-sign-pdf', 'webpage-to-pdf']],
       ['형식과 용량 맞추기', '제출처가 PDF나 JPG만 받거나 용량을 제한할 때, 메일 첨부 한도를 넘길 때 확인합니다.', ['file-formats', 'photo-size', 'iphone-preview-pdf-compress', 'zip-unzip', 'gmail-large-attachment-drive-link']],
+      ['엑셀로 명단을 만들 때', '전화번호의 0이 사라지거나 동호수가 날짜로 바뀔 때, 받은 파일에 글자가 안 써질 때 볼 글입니다.', ['excel-leading-zero-phone-number-date', 'word-excel-read-only-protected-view']],
       ['종이로 뽑아야 할 때', '엑셀 표가 두 장으로 갈라지거나, 프린터가 오프라인이거나, 인쇄가 멈췄을 때 볼 글입니다.', ['excel-print-fit-one-page', 'printer-offline', 'windows-printer-stuck-queue']]
     ]
   }
