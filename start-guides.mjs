@@ -9,7 +9,8 @@ export const startGuides = [
       ['전화와 알림을 놓치지 않게', '벨이 안 울리거나 알림이 조용해졌을 때 고장부터 의심하기 전에 확인할 곳입니다.', ['galaxy-ringtone-not-ringing', 'iphone-focus-notifications', 'android-notifications', 'iphone-call-recording', 'iphone-alarm-not-ringing-quiet']],
       ['안전하게 쓰기', '모르는 번호, 가짜 바이러스 경고, 낯선 QR 코드처럼 조심해야 할 상황과 위급할 때 대비해 둘 설정입니다.', ['iphone-block-unknown-calls-texts', 'galaxy-block-spam-calls-texts', 'android-chrome-site-alerts', 'iphone-qr-code', 'iphone-medical-id-emergency-contacts']],
       ['문제가 생겼을 때', '휴대폰을 잃어버렸거나, 쓰던 앱이 안 보이거나, 저장 공간·배터리가 금방 바닥날 때 차례로 볼 글입니다.', ['android-find-lost-phone', 'iphone-storage-full', 'galaxy-storage-full', 'iphone-battery-drains-fast', 'iphone-app-icon-disappeared-home-screen']],
-      ['안 꺼지거나 멈췄을 때', '전원이 꺼지지 않거나, 화면이 굳었거나, 휴대폰이 갑자기 화면을 소리 내 읽을 때 볼 글입니다.', ['galaxy-power-off-side-button-bixby-gemini', 'iphone-frozen-force-restart', 'android-talkback-turn-off']]
+      ['안 꺼지거나 멈췄을 때', '전원이 꺼지지 않거나, 화면이 굳었거나, 휴대폰이 갑자기 화면을 소리 내 읽을 때 볼 글입니다.', ['galaxy-power-off-side-button-bixby-gemini', 'iphone-frozen-force-restart', 'android-talkback-turn-off']],
+      ['가족 생신과 약속 챙기기', '해마다 양력 날짜가 바뀌는 음력 생신을 갤럭시 캘린더에 넣고 알림을 받는 방법입니다.', ['galaxy-calendar-lunar-birthday-repeat']]
     ]
   },
   {
